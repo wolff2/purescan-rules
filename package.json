@@ -1,0 +1,14 @@
+{
+  "name": "purescan-rules",
+  "version": "0.1.0",
+  "description": "Open rules engine behind PureScan: multilingual food-label additive, allergen and halal/kosher detection with a regression test suite.",
+  "license": "MIT",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test-additives.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
